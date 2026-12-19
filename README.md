@@ -16,14 +16,24 @@ I obtained the data set from this website: https://www.kaggle.com/datasets/fedes
 Structure of the repository
 ----------------------------
 
-your-project/
-├── README.md
-  ├── dependencies.txt
-  └── py/
-    ├── functions.py
-    ├── Q1_folder/
-    │ └── Q1_notebook.ipynb
-    ├── Q2_folder/
-    │ └── Q2_notebook.ipynb
-    └── Q3_folder/
-      └── Q3_notebook.ipynb
+# Structure of the repository
+
+```text
+Coursework-2/
+|
+|-- README.md
+|-- dependencies.txt
+|
+|-- py/
+    |
+    |-- functions.py
+    |
+    |-- Q1_folder/
+    |   |-- Q1_notebook.ipynb
+    |
+    |-- Q2_folder/
+    |   |-- Q2_notebook.ipynb
+    |
+    |-- Q3_folder/
+        |-- Q3_notebook.ipynb
+```
